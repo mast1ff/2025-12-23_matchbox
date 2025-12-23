@@ -1,0 +1,14 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+
+# Wrangler outputs
+.wrangler
+
+# Misc
+.DS_Store
+
+# DB files
+*.db
